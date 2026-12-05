@@ -124,6 +124,10 @@ def email_html(meta, md_text: str, repo: str | None = None) -> str:
         return custom_design_html(meta)
     prefix = image_base(repo)
     signoff_img = prefix + "images/kj-signoff.jpg"
+    # A line "[[ps]]" in the body moves everything after it below KJ's sign-off.
+    main_md, _, ps_md = md_text.partition("\n[[ps]]\n")
+    ps_row = (f'<tr><td style="background:#ffffff;padding:0 24px 32px;">\n{body_html(ps_md, prefix)}\n</td></tr>'
+              if ps_md.strip() else "")
     return f"""<div style="background:{WARM};padding:0;margin:0;">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:600px;margin:0 auto;">
 <tr><td style="background:{PLUM};padding:28px 24px;text-align:center;border-radius:16px 16px 0 0;">
@@ -131,7 +135,7 @@ def email_html(meta, md_text: str, repo: str | None = None) -> str:
   <div style="font-family:Georgia,serif;font-size:30px;font-weight:bold;color:#ffffff;">Pawsitive Vibes</div>
 </td></tr>
 <tr><td style="background:#ffffff;padding:32px 24px 8px;">
-{body_html(md_text, prefix)}
+{body_html(main_md, prefix)}
 </td></tr>
 <tr><td style="background:#ffffff;padding:8px 24px 32px;">
   <table role="presentation" cellpadding="0" cellspacing="0"><tr>
@@ -139,6 +143,7 @@ def email_html(meta, md_text: str, repo: str | None = None) -> str:
     <td style="vertical-align:middle;font-family:Georgia,serif;font-size:18px;color:{PLUM};"><em>With love and purrs,</em><br><strong>KJ</strong></td>
   </tr></table>
 </td></tr>
+{ps_row}
 <tr><td style="background:{LAVENDER};padding:20px 24px;text-align:center;border-radius:0 0 16px 16px;font-family:Arial,sans-serif;font-size:14px;color:{CHARCOAL};">
   <a href="https://kjontheair.com" style="color:{PLUM};font-weight:bold;">kjontheair.com</a> &nbsp;·&nbsp;
   <a href="https://www.etsy.com/shop/SuPURRShop" style="color:{PLUM};font-weight:bold;">SuPURRShop</a>
