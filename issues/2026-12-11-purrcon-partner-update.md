@@ -4,6 +4,7 @@ preview: "Lock in by 12/18 and you still get early perks."
 status: send
 brand: purrcon
 send_at: 2026-12-11 09:00
+update: 1
 to: PurrCon Partner Update Dec 2026
 ---
 Hi friend,
@@ -36,7 +37,7 @@ Before the holidays get loud, I wanted to show you what we've been up to, share 
 
 ![Evie, 91, with Brave Box #1 from Grayson's 12 Days of Brave](https://kjontheair.com/images/evie-brave-box-1.jpg)
 
-This season, **PurrCon's Purr It Forward** initiative is surprising cat lovers who could use some extra comfort with Brave Boxes, filled with gifts for them and their cats. A big thank-you to the partners who filled them: **Dr. Elsey's, Sylvester AI, Hide & Scratch, Smitten Kitten Cat Cafe, Business Furniture Co. and West Market at the Square**. That's what partnering with PurrCon looks like: showing up for cat people when it matters.
+This season, **PurrCon's Purr It Forward** initiative teamed up with **the Grayson Foundation**, named for my Big Brave Boy, Grayson, to surprise cat lovers who could use some extra comfort with **Brave Boxes**, filled with gifts for them and their cats. A big thank-you to the partners who filled them: **Dr. Elsey's, Sylvester AI, Hide & Scratch, Smitten Kitten Cat Cafe, Business Furniture Co. and West Market at the Square.** When you partner with PurrCon, you become part of that story, doing even more good for cats long after the convention doors close.
 
 ## Our community keeps growing 💜
 

@@ -7,7 +7,7 @@ import json
 import os
 import time
 import sys
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.error import HTTPError
 from urllib.request import Request, urlopen
@@ -166,6 +166,22 @@ def main():
             print(f"skip (not marked send): {issue.name}")
             continue
         if receipt.exists():
+            # `update: <n>` changes the wording of a broadcast that is scheduled
+            # but has not gone out yet. Each new number is applied once.
+            done = json.loads(receipt.read_text())
+            upd = meta.get("update")
+            if upd is not None and str(upd) != str(done.get("update")):
+                sa = done.get("send_at")
+                cutoff = (datetime.now(timezone.utc) + timedelta(minutes=3)).strftime("%Y-%m-%dT%H:%M:%SZ")
+                if not sa or sa <= cutoff:
+                    raise SystemExit(f"{issue.name}: too late to update, it sends at {sa}")
+                kit_call(key, "PUT", f"/broadcasts/{done['broadcast_id']}", {
+                    "subject": meta["subject"], "preview_text": meta["preview"],
+                    "content": email_html(meta, body, repo)})
+                done["update"] = str(upd)
+                receipt.write_text(json.dumps(done, indent=2))
+                print(f"updated {issue.name} → Kit broadcast {done['broadcast_id']} (still sends {sa} UTC)")
+                continue
             print(f"skip (already sent): {issue.name}")
             continue
 
