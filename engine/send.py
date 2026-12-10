@@ -182,6 +182,8 @@ def main():
             "published_at": send_at,
             "send_at": None if status == "kit-draft" else send_at,
         }
+        if meta.get("from"):  # a verified Kit sending address, e.g. for Grayson Foundation emails
+            payload["email_address"] = str(meta["from"]).strip()
         audience = audience_filter(meta, key)
         if audience:
             payload["subscriber_filter"] = audience
