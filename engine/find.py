@@ -1,0 +1,112 @@
+"""Find people in Kit by part of their email or first name, and size an
+audience built from several tags minus opt-out tags.
+
+Reads checks/find.txt:
+    find: <term>            one per line; matches email address or first name
+    include: <tag name>     tags to add up for the audience
+    exclude: <tag name>     opt-out tags to leave out
+
+Writes reports/find.json with masked emails only (j***@example.com), so no
+full subscriber address is ever saved in the repo.
+"""
+import json
+import sys
+from datetime import datetime, timezone
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).parent))
+from check import ROOT, get  # noqa: E402
+
+
+def mask(email: str) -> str:
+    local, _, domain = email.partition("@")
+    return (local[:1] + "***@" + domain) if domain else "***"
+
+
+def tag_ids():
+    out, after = {}, None
+    while True:
+        page = get("/tags?per_page=1000" + (f"&after={after}" if after else ""))
+        for t in page.get("tags", []):
+            out[t["name"].strip().lower()] = t["id"]
+        p = page.get("pagination", {})
+        if not p.get("has_next_page"):
+            return out
+        after = p.get("end_cursor")
+
+
+def members(tag_id):
+    ids, after = set(), None
+    while True:
+        page = get(f"/tags/{tag_id}/subscribers?per_page=1000"
+                   + (f"&after={after}" if after else ""))
+        ids.update(s["id"] for s in page.get("subscribers", []))
+        p = page.get("pagination", {})
+        if not p.get("has_next_page"):
+            return ids
+        after = p.get("end_cursor")
+
+
+def all_subscribers():
+    subs, after = [], None
+    while True:
+        page = get("/subscribers?status=all&per_page=1000"
+                   + (f"&after={after}" if after else ""))
+        subs += page.get("subscribers", [])
+        p = page.get("pagination", {})
+        if not p.get("has_next_page"):
+            return subs
+        after = p.get("end_cursor")
+
+
+def main():
+    lines = (ROOT / "checks" / "find.txt").read_text().splitlines()
+    finds = [l.split(":", 1)[1].strip().lower() for l in lines if l.lower().startswith("find:")]
+    inc = [l.split(":", 1)[1].strip() for l in lines if l.lower().startswith("include:")]
+    exc = [l.split(":", 1)[1].strip() for l in lines if l.lower().startswith("exclude:")]
+
+    tags = tag_ids()
+    tag_name = {v: k for k, v in tags.items()}
+    report = {"checked_at": datetime.now(timezone.utc).isoformat(), "missing_tags": []}
+
+    def ids_for(names):
+        got = set()
+        for n in names:
+            tid = tags.get(n.lower())
+            if tid is None:
+                report["missing_tags"].append(n)
+                continue
+            got |= members(tid)
+        return got
+
+    audience = ids_for(inc)
+    blocked = ids_for(exc)
+    subs = all_subscribers()
+    by_id = {s["id"]: s for s in subs}
+    active_aud = {i for i in audience - blocked if by_id.get(i, {}).get("state") == "active"}
+    report["audience"] = {
+        "include_tags": inc, "exclude_tags": exc,
+        "people_on_include_tags": len(audience),
+        "left_out_by_opt_out_tags": len(audience & blocked),
+        "active_after_opt_outs": len(active_aud),
+    }
+
+    found = []
+    for term in finds:
+        for s in subs:
+            email = (s.get("email_address") or "").lower()
+            name = (s.get("first_name") or "").lower()
+            if term in email or (name and term in name):
+                found.append({
+                    "term": term, "email": mask(email), "first_name": s.get("first_name"),
+                    "state": s.get("state"),
+                    "in_audience": s["id"] in active_aud,
+                    "opted_out_tag": s["id"] in blocked,
+                })
+    report["matches"] = found
+    (ROOT / "reports" / "find.json").write_text(json.dumps(report, indent=2))
+    print(json.dumps(report, indent=2))
+
+
+if __name__ == "__main__":
+    main()

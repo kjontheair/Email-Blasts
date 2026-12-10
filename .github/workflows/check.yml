@@ -23,6 +23,7 @@ jobs:
         run: |
           python engine/check.py
           if [ -f checks/lookup.txt ]; then python engine/lookup.py; fi
+          if [ -f checks/find.txt ]; then python engine/find.py; fi
       - name: Save report
         run: |
           git config user.name "Pawsitive Vibes robot"
