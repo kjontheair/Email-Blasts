@@ -1,28 +1,28 @@
 {
-  "checked_at": "2026-12-05T16:37:25.806010+00:00",
+  "checked_at": "2026-12-10T18:20:49.094902+00:00",
   "ok": true,
   "account_name": "KJ Media Company",
-  "plan": "creator",
-  "total_subscribers": 928,
+  "plan": "free",
+  "total_subscribers": 953,
   "tags": [
     {
       "name": "kj's krew",
       "id": 25836791,
-      "count": 787
+      "count": 812
     },
     {
       "name": "PURRCON PARTNERS AND MEDIA TOTAL",
       "id": 25836649,
-      "count": 169
-    },
-    {
-      "name": "Press",
-      "id": 25836653,
-      "count": 100
+      "count": 170
     },
     {
       "name": "kickstarter",
       "id": 25836705,
+      "count": 99
+    },
+    {
+      "name": "Press",
+      "id": 25836653,
       "count": 99
     },
     {
@@ -33,7 +33,12 @@
     {
       "name": "CAT PARTNER LEADS - NOT PAST SPONSORS",
       "id": 25836640,
-      "count": 80
+      "count": 79
+    },
+    {
+      "name": "KJ's Krew:Cat Life & The SuPURR Society \ud83d\udc3e",
+      "id": 25836836,
+      "count": 75
     },
     {
       "name": "kj krew",
@@ -46,18 +51,13 @@
       "count": 59
     },
     {
-      "name": "Kinda Nerdy Awards",
-      "id": 25836876,
-      "count": 55
-    },
-    {
       "name": "Purr Prom Attendees 2025",
       "id": 25836899,
       "count": 54
     },
     {
-      "name": "KJ's Krew:Cat Life & The SuPURR Society \ud83d\udc3e",
-      "id": 25836836,
+      "name": "Kinda Nerdy Awards",
+      "id": 25836876,
       "count": 54
     },
     {
@@ -69,6 +69,11 @@
       "name": "popcon 2024",
       "id": 25836725,
       "count": 50
+    },
+    {
+      "name": "Purrcon Community",
+      "id": 25836985,
+      "count": 48
     },
     {
       "name": "KJ's Krew:Send me Grayson Foundation updates",
@@ -91,9 +96,14 @@
       "count": 39
     },
     {
+      "name": "PURRCON TICKET HOLDERS UPLOAD 2026 HOLIDAY",
+      "id": 27047697,
+      "count": 37
+    },
+    {
       "name": "CAT VENDORS",
       "id": 25836655,
-      "count": 38
+      "count": 37
     },
     {
       "name": "GPE",
@@ -116,14 +126,29 @@
       "count": 33
     },
     {
+      "name": "CAT VENDORS NOT PRESS 11/2026",
+      "id": 27047422,
+      "count": 26
+    },
+    {
       "name": "grayson foundation donors",
       "id": 25836954,
       "count": 24
     },
     {
+      "name": "PurrCon 2026",
+      "id": 25836900,
+      "count": 23
+    },
+    {
       "name": "new cat press 2026",
       "id": 25836647,
-      "count": 22
+      "count": 21
+    },
+    {
+      "name": "PURRCON PARTNERS NOT FOR BOOTH EMAILS",
+      "id": 27047416,
+      "count": 20
     },
     {
       "name": "PURRCON 2027 RENEWAL LIST",
@@ -206,6 +231,11 @@
       "count": 14
     },
     {
+      "name": "GUEST/EXPERT",
+      "id": 25836651,
+      "count": 13
+    },
+    {
       "name": "PURRCON VIP 2026",
       "id": 25836989,
       "count": 12
@@ -213,11 +243,6 @@
     {
       "name": "PurrCon emails",
       "id": 25836986,
-      "count": 12
-    },
-    {
-      "name": "PurrCon 2026",
-      "id": 25836900,
       "count": 12
     },
     {
@@ -236,6 +261,11 @@
       "count": 12
     },
     {
+      "name": "PURRCON ADD BEFORE HOLIDAY EMAIL 2026",
+      "id": 27047696,
+      "count": 11
+    },
+    {
       "name": "SIGNED UP FOR SUPURR IN 60 2026",
       "id": 25836740,
       "count": 11
@@ -244,11 +274,6 @@
       "name": "purrcon holiday priority window email",
       "id": 25836731,
       "count": 11
-    },
-    {
-      "name": "GUEST/EXPERT",
-      "id": 25836651,
-      "count": 10
     },
     {
       "name": "Joey's Journey",
@@ -281,13 +306,18 @@
       "count": 6
     },
     {
+      "name": "PURRCON GENERAL",
+      "id": 25836816,
+      "count": 6
+    },
+    {
       "name": "birthday free month",
       "id": 25836676,
       "count": 5
     },
     {
-      "name": "KJ's Krew:Tell me when Grayson the Big Brave Cat is available to pre-order",
-      "id": 25837007,
+      "name": "PUrrCon new leads 2026/27",
+      "id": 27047405,
       "count": 4
     },
     {
@@ -301,18 +331,18 @@
       "count": 4
     },
     {
-      "name": "KJ's Krew:Send me the 21 Days of Being Brave Like Grayson emails",
-      "id": 25836922,
-      "count": 4
-    },
-    {
-      "name": "PURRCON GENERAL",
-      "id": 25836816,
-      "count": 4
+      "name": "KJ's Krew:Tell me when Grayson the Big Brave Cat is available to pre-order",
+      "id": 25837007,
+      "count": 3
     },
     {
       "name": "purrcon missing",
       "id": 25836987,
+      "count": 3
+    },
+    {
+      "name": "KJ's Krew:Send me the 21 Days of Being Brave Like Grayson emails",
+      "id": 25836922,
       "count": 3
     },
     {
@@ -359,6 +389,11 @@
       "name": "personal note only",
       "id": 25836643,
       "count": 2
+    },
+    {
+      "name": "Imported December 10th, 2026 at 1:04 PM",
+      "id": 27195468,
+      "count": 1
     },
     {
       "name": "KJ TEST",
@@ -478,11 +513,6 @@
     {
       "name": "purrcon partners to move to audience",
       "id": 25836988,
-      "count": 0
-    },
-    {
-      "name": "Purrcon Community",
-      "id": 25836985,
       "count": 0
     },
     {
