@@ -1,20 +1,5 @@
-find: sylvester
-find: elsey
-find: smittenkitten
-find: smitten
-find: cian
-find: spang
-find: hideandscratch
-find: karin
-include: PurrCon Partners 2026
-include: Partner/Sponsor
-include: PURRCON 2027 RENEWAL LIST
-include: PUrrCon Partner
-include: PurrCon Sponsor 2025
-include: CAT PARTNER LEADS - NOT PAST SPONSORS
-include: CAT VENDORS
-include: CAT VENDOR
-exclude: NO PURRCON SPONSOR EMAIL 2026
-exclude: Only personal notes
-exclude: personal note only
-build_tag: PurrCon Partner Update Dec 2026
+find: spitler
+find: patty
+find: rita
+find: tom
+find: dock

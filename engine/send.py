@@ -62,13 +62,15 @@ PROTECTED = {
         ],
         "only_tag": "Grayson Updates Only",
     },
+    # Press contacts skip "everyone" emails unless the issue says `include: press`,
+    # except friends KJ tags "Press Friend" (Dec 10, 2026).
+    "press": {
+        "source": ["Press", "imported from og press", "CAT PRESS ONLY",
+                   "new cat press 2026", "press release only"],
+        "also_chose": ["Press Friend"],
+        "only_tag": "Press Only (auto)",
+    },
 }
-
-
-# Press contacts never get "everyone" emails unless the issue says
-# `include: press`. (KJ's rule, Dec 10, 2026: community emails aren't for press.)
-PRESS_TAGS = ["Press", "imported from og press", "CAT PRESS ONLY",
-              "new cat press 2026", "press release only"]
 
 
 def kit_call(key, method, path, body=None, tries=6):
@@ -107,8 +109,9 @@ def refresh_only_tag(key, group):
     regular emails. Returns the only_tag id."""
     cfg = PROTECTED[group]
     tags = kit_tags(key)
-    source = set().union(*(tag_members(key, i) for i in _ids(cfg["source"], tags)))
-    chose = set().union(set(), *(tag_members(key, i) for i in _ids(cfg["also_chose"], tags)))
+    have_names = lambda names: [n for n in names if n.strip().lower() in tags]  # noqa: E731
+    source = set().union(set(), *(tag_members(key, i) for i in _ids(have_names(cfg["source"]), tags)))
+    chose = set().union(set(), *(tag_members(key, i) for i in _ids(have_names(cfg["also_chose"]), tags)))
     want = source - chose
     only_id = tags.get(cfg["only_tag"].strip().lower())
     if only_id is None:
@@ -149,8 +152,6 @@ def audience_filter(meta, key: str):
 
     if [n.strip().lower() for n in to] == ["everyone"]:
         skip = [refresh_only_tag(key, g) for g in PROTECTED if g not in included]
-        if "press" not in included:
-            skip += [tags[n.lower()] for n in PRESS_TAGS if n.lower() in tags]
         if not skip:
             return None
         return [{"none": [{"type": "tag", "ids": skip}]}]

@@ -106,6 +106,9 @@ def main():
         report["built_tag"] = {"name": name, "id": tid, "added": len(active_aud - already),
                                "now_on_tag": len(members(tid))}
 
+    from send import PROTECTED  # noqa: E402
+    press = ids_for(PROTECTED["press"]["source"])
+    report["missing_tags"] = [m for m in report["missing_tags"] if m not in PROTECTED["press"]["source"]]
     found = []
     for term in finds:
         for s in subs:
@@ -117,6 +120,7 @@ def main():
                     "state": s.get("state"),
                     "in_audience": s["id"] in active_aud,
                     "opted_out_tag": s["id"] in blocked,
+                    "on_press_tag": s["id"] in press,
                 })
     report["matches"] = found
     (ROOT / "reports" / "find.json").write_text(json.dumps(report, indent=2))
