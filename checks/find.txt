@@ -17,3 +17,4 @@ include: CAT VENDOR
 exclude: NO PURRCON SPONSOR EMAIL 2026
 exclude: Only personal notes
 exclude: personal note only
+build_tag: PurrCon Partner Update Dec 2026

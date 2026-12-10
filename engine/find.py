@@ -15,7 +15,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
-from check import ROOT, get  # noqa: E402
+from check import KEY, ROOT, get  # noqa: E402
 
 
 def mask(email: str) -> str:
@@ -64,6 +64,7 @@ def main():
     finds = [l.split(":", 1)[1].strip().lower() for l in lines if l.lower().startswith("find:")]
     inc = [l.split(":", 1)[1].strip() for l in lines if l.lower().startswith("include:")]
     exc = [l.split(":", 1)[1].strip() for l in lines if l.lower().startswith("exclude:")]
+    build = [l.split(":", 1)[1].strip() for l in lines if l.lower().startswith("build_tag:")]
 
     tags = tag_ids()
     tag_name = {v: k for k, v in tags.items()}
@@ -90,6 +91,20 @@ def main():
         "left_out_by_opt_out_tags": len(audience & blocked),
         "active_after_opt_outs": len(active_aud),
     }
+
+    if build:
+        # Put the audience on one clean tag (create it if needed) so a send can
+        # target it directly; opt-outs are already left out above.
+        from send import kit_call  # noqa: E402
+        name = build[0]
+        tid = tags.get(name.lower())
+        if tid is None:
+            tid = kit_call(KEY, "POST", "/tags", {"name": name})["tag"]["id"]
+        already = members(tid)
+        for sid in sorted(active_aud - already):
+            kit_call(KEY, "POST", f"/tags/{tid}/subscribers/{sid}", {})
+        report["built_tag"] = {"name": name, "id": tid, "added": len(active_aud - already),
+                               "now_on_tag": len(members(tid))}
 
     found = []
     for term in finds:
