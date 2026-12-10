@@ -17,6 +17,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - run: pip install markdown pyyaml
       - name: Ask Kit for account and tags
         env:
           KIT_API_KEY: ${{ secrets.KIT_API_KEY }}
