@@ -1,128 +1,94 @@
 {
-  "checked_at": "2026-12-10T18:53:07.018015+00:00",
+  "checked_at": "2026-12-10T19:12:24.680407+00:00",
   "missing_tags": [],
   "audience": {
-    "include_tags": [
-      "PurrCon Partners 2026",
-      "Partner/Sponsor",
-      "PURRCON 2027 RENEWAL LIST",
-      "PUrrCon Partner",
-      "PurrCon Sponsor 2025",
-      "CAT PARTNER LEADS - NOT PAST SPONSORS",
-      "CAT VENDORS",
-      "CAT VENDOR"
-    ],
-    "exclude_tags": [
-      "NO PURRCON SPONSOR EMAIL 2026",
-      "Only personal notes",
-      "personal note only"
-    ],
-    "people_on_include_tags": 135,
-    "left_out_by_opt_out_tags": 7,
-    "active_after_opt_outs": 128
-  },
-  "built_tag": {
-    "name": "PurrCon Partner Update Dec 2026",
-    "id": 27196222,
-    "added": 0,
-    "now_on_tag": 128
+    "include_tags": [],
+    "exclude_tags": [],
+    "people_on_include_tags": 0,
+    "left_out_by_opt_out_tags": 0,
+    "active_after_opt_outs": 0
   },
   "matches": [
     {
-      "term": "sylvester",
-      "email": "s***@sylvester.ai",
-      "first_name": "Susan",
-      "state": "active",
-      "in_audience": true,
-      "opted_out_tag": false
-    },
-    {
-      "term": "elsey",
-      "email": "s***@drelseys.com",
-      "first_name": "Sean",
-      "state": "active",
-      "in_audience": true,
-      "opted_out_tag": false
-    },
-    {
-      "term": "elsey",
-      "email": "r***@drelseys.com",
-      "first_name": "Ryan",
-      "state": "active",
-      "in_audience": true,
-      "opted_out_tag": false
-    },
-    {
-      "term": "smittenkitten",
-      "email": "h***@smittenkittencatcafe.com",
-      "first_name": "Holly",
-      "state": "active",
-      "in_audience": true,
-      "opted_out_tag": false
-    },
-    {
-      "term": "smitten",
-      "email": "h***@smittenkittencatcafe.com",
-      "first_name": "Holly",
-      "state": "active",
-      "in_audience": true,
-      "opted_out_tag": false
-    },
-    {
-      "term": "spang",
-      "email": "s***@gmail.com",
-      "first_name": "Seanne",
-      "state": "active",
-      "in_audience": false,
-      "opted_out_tag": false
-    },
-    {
-      "term": "spang",
-      "email": "a***@gmail.com",
-      "first_name": "Angel",
-      "state": "active",
-      "in_audience": false,
-      "opted_out_tag": false
-    },
-    {
-      "term": "spang",
-      "email": "s***@hotmail.com",
-      "first_name": "Seanne Spangenburg",
-      "state": "active",
-      "in_audience": false,
-      "opted_out_tag": false
-    },
-    {
-      "term": "spang",
-      "email": "s***@sojoscapital.com",
-      "first_name": "Seanne",
-      "state": "active",
-      "in_audience": true,
-      "opted_out_tag": false
-    },
-    {
-      "term": "hideandscratch",
-      "email": "c***@hideandscratch.com",
-      "first_name": "Carin",
-      "state": "active",
-      "in_audience": true,
-      "opted_out_tag": false
-    },
-    {
-      "term": "karin",
-      "email": "k***@gmail.com",
+      "term": "spitler",
+      "email": "p***@wishtv.com",
       "first_name": null,
       "state": "active",
       "in_audience": false,
-      "opted_out_tag": false
+      "opted_out_tag": false,
+      "on_press_tag": true
     },
     {
-      "term": "karin",
-      "email": "k***@thesquare.com",
-      "first_name": "Karin",
-      "state": "bounced",
+      "term": "patty",
+      "email": "p***@wishtv.com",
+      "first_name": null,
+      "state": "active",
       "in_audience": false,
-      "opted_out_tag": false
+      "opted_out_tag": false,
+      "on_press_tag": true
+    },
+    {
+      "term": "rita",
+      "email": "r***@ritareimers.com",
+      "first_name": "Rita",
+      "state": "active",
+      "in_audience": false,
+      "opted_out_tag": false,
+      "on_press_tag": false
+    },
+    {
+      "term": "rita",
+      "email": "s***@aol.com",
+      "first_name": "Rita Rose",
+      "state": "active",
+      "in_audience": false,
+      "opted_out_tag": false,
+      "on_press_tag": true
+    },
+    {
+      "term": "tom",
+      "email": "t***@bridgetomentalwellness.com",
+      "first_name": null,
+      "state": "active",
+      "in_audience": false,
+      "opted_out_tag": false,
+      "on_press_tag": false
+    },
+    {
+      "term": "tom",
+      "email": "t***@hotmail.com",
+      "first_name": null,
+      "state": "active",
+      "in_audience": false,
+      "opted_out_tag": false,
+      "on_press_tag": false
+    },
+    {
+      "term": "tom",
+      "email": "t***@townepost.com",
+      "first_name": null,
+      "state": "active",
+      "in_audience": false,
+      "opted_out_tag": false,
+      "on_press_tag": true
+    },
+    {
+      "term": "tom",
+      "email": "t***@noahshospitals.com",
+      "first_name": "Tom Dock ",
+      "state": "active",
+      "in_audience": false,
+      "opted_out_tag": false,
+      "on_press_tag": false
+    },
+    {
+      "term": "dock",
+      "email": "t***@noahshospitals.com",
+      "first_name": "Tom Dock ",
+      "state": "active",
+      "in_audience": false,
+      "opted_out_tag": false,
+      "on_press_tag": false
     }
   ]
 }

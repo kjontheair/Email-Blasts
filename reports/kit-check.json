@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-10T18:47:50.216624+00:00",
+  "checked_at": "2026-12-10T19:07:45.434927+00:00",
   "ok": true,
   "account_name": "KJ Media Company",
   "plan": "free",
@@ -14,6 +14,11 @@
       "name": "PURRCON PARTNERS AND MEDIA TOTAL",
       "id": 25836649,
       "count": 170
+    },
+    {
+      "name": "PurrCon Partner Update Dec 2026",
+      "id": 27196222,
+      "count": 128
     },
     {
       "name": "kickstarter",
@@ -444,11 +449,6 @@
       "name": "Warm leads leads from CWA",
       "id": 25836659,
       "count": 1
-    },
-    {
-      "name": "PurrCon Partner Update Dec 2026",
-      "id": 27196222,
-      "count": 0
     },
     {
       "name": "Wine",
