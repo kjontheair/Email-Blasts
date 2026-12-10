@@ -1,5 +1,4 @@
-find: spitler
-find: patty
-find: rita
-find: tom
-find: dock
+tag_as: Press Friend
+tag: spitler
+tag: rita rose
+tag: tom dock

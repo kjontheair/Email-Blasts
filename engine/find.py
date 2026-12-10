@@ -123,6 +123,26 @@ def main():
                     "on_press_tag": s["id"] in press,
                 })
     report["matches"] = found
+
+    # `tag_as: <tag>` + `tag: <term>` lines: give the tag to the ONE person each
+    # term matches (email or first name). Ambiguous or missing terms are skipped.
+    tag_as = [l.split(":", 1)[1].strip() for l in lines if l.lower().startswith("tag_as:")]
+    terms = [l.split(":", 1)[1].strip().lower() for l in lines if l.lower().startswith("tag:")]
+    if tag_as and terms:
+        from send import kit_call  # noqa: E402
+        tid = tags.get(tag_as[0].lower())
+        if tid is None:
+            tid = kit_call(KEY, "POST", "/tags", {"name": tag_as[0]})["tag"]["id"]
+        done = []
+        for term in terms:
+            hits = [s for s in subs if term in (s.get("email_address") or "").lower()
+                    or term in (s.get("first_name") or "").lower().strip()]
+            if len(hits) != 1:
+                done.append({"term": term, "result": f"skipped: {len(hits)} matches"})
+                continue
+            kit_call(KEY, "POST", f"/tags/{tid}/subscribers/{hits[0]['id']}", {})
+            done.append({"term": term, "result": "tagged " + mask(hits[0]["email_address"])})
+        report["tagged"] = {"tag": tag_as[0], "results": done}
     (ROOT / "reports" / "find.json").write_text(json.dumps(report, indent=2))
     print(json.dumps(report, indent=2))
 
