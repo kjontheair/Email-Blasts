@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-10T19:12:24.680407+00:00",
+  "checked_at": "2026-12-10T19:18:06.151718+00:00",
   "missing_tags": [],
   "audience": {
     "include_tags": [],
@@ -8,87 +8,22 @@
     "left_out_by_opt_out_tags": 0,
     "active_after_opt_outs": 0
   },
-  "matches": [
-    {
-      "term": "spitler",
-      "email": "p***@wishtv.com",
-      "first_name": null,
-      "state": "active",
-      "in_audience": false,
-      "opted_out_tag": false,
-      "on_press_tag": true
-    },
-    {
-      "term": "patty",
-      "email": "p***@wishtv.com",
-      "first_name": null,
-      "state": "active",
-      "in_audience": false,
-      "opted_out_tag": false,
-      "on_press_tag": true
-    },
-    {
-      "term": "rita",
-      "email": "r***@ritareimers.com",
-      "first_name": "Rita",
-      "state": "active",
-      "in_audience": false,
-      "opted_out_tag": false,
-      "on_press_tag": false
-    },
-    {
-      "term": "rita",
-      "email": "s***@aol.com",
-      "first_name": "Rita Rose",
-      "state": "active",
-      "in_audience": false,
-      "opted_out_tag": false,
-      "on_press_tag": true
-    },
-    {
-      "term": "tom",
-      "email": "t***@bridgetomentalwellness.com",
-      "first_name": null,
-      "state": "active",
-      "in_audience": false,
-      "opted_out_tag": false,
-      "on_press_tag": false
-    },
-    {
-      "term": "tom",
-      "email": "t***@hotmail.com",
-      "first_name": null,
-      "state": "active",
-      "in_audience": false,
-      "opted_out_tag": false,
-      "on_press_tag": false
-    },
-    {
-      "term": "tom",
-      "email": "t***@townepost.com",
-      "first_name": null,
-      "state": "active",
-      "in_audience": false,
-      "opted_out_tag": false,
-      "on_press_tag": true
-    },
-    {
-      "term": "tom",
-      "email": "t***@noahshospitals.com",
-      "first_name": "Tom Dock ",
-      "state": "active",
-      "in_audience": false,
-      "opted_out_tag": false,
-      "on_press_tag": false
-    },
-    {
-      "term": "dock",
-      "email": "t***@noahshospitals.com",
-      "first_name": "Tom Dock ",
-      "state": "active",
-      "in_audience": false,
-      "opted_out_tag": false,
-      "on_press_tag": false
-    }
-  ]
+  "matches": [],
+  "tagged": {
+    "tag": "Press Friend",
+    "results": [
+      {
+        "term": "spitler",
+        "result": "tagged p***@wishtv.com"
+      },
+      {
+        "term": "rita rose",
+        "result": "tagged s***@aol.com"
+      },
+      {
+        "term": "tom dock",
+        "result": "tagged t***@noahshospitals.com"
+      }
+    ]
+  }
 }
