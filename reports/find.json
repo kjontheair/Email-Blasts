@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-10T18:45:25.667327+00:00",
+  "checked_at": "2026-12-10T18:53:07.018015+00:00",
   "missing_tags": [],
   "audience": {
     "include_tags": [
@@ -24,8 +24,8 @@
   "built_tag": {
     "name": "PurrCon Partner Update Dec 2026",
     "id": 27196222,
-    "added": 128,
-    "now_on_tag": 0
+    "added": 0,
+    "now_on_tag": 128
   },
   "matches": [
     {
