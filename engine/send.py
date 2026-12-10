@@ -65,6 +65,12 @@ PROTECTED = {
 }
 
 
+# Press contacts never get "everyone" emails unless the issue says
+# `include: press`. (KJ's rule, Dec 10, 2026: community emails aren't for press.)
+PRESS_TAGS = ["Press", "imported from og press", "CAT PRESS ONLY",
+              "new cat press 2026", "press release only"]
+
+
 def kit_call(key, method, path, body=None, tries=6):
     """Paced Kit API call (120/min limit) that waits out a 429."""
     for attempt in range(tries):
@@ -143,6 +149,8 @@ def audience_filter(meta, key: str):
 
     if [n.strip().lower() for n in to] == ["everyone"]:
         skip = [refresh_only_tag(key, g) for g in PROTECTED if g not in included]
+        if "press" not in included:
+            skip += [tags[n.lower()] for n in PRESS_TAGS if n.lower() in tags]
         if not skip:
             return None
         return [{"none": [{"type": "tag", "ids": skip}]}]
