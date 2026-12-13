@@ -1,7 +1,7 @@
 ---
 subject: A little holiday gift from Grayson 🎁
 preview: Thank you for spending your Sunday morning with us. This one's just for you.
-status: draft
+status: send
 send_at: now
 to: Holiday Story Time 2026
 ---
