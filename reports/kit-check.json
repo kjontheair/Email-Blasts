@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-10T19:13:04.290566+00:00",
+  "checked_at": "2026-12-13T20:03:05.693231+00:00",
   "ok": true,
   "account_name": "KJ Media Company",
   "plan": "free",
-  "total_subscribers": 953,
+  "total_subscribers": 952,
   "tags": [
     {
       "name": "kj's krew",
       "id": 25836791,
-      "count": 812
+      "count": 811
     },
     {
       "name": "PURRCON PARTNERS AND MEDIA TOTAL",
@@ -334,6 +334,11 @@
       "name": "NO PURRCON SPONSOR EMAIL 2026",
       "id": 25836974,
       "count": 4
+    },
+    {
+      "name": "Press Friend",
+      "id": 27197106,
+      "count": 3
     },
     {
       "name": "KJ's Krew:Tell me when Grayson the Big Brave Cat is available to pre-order",

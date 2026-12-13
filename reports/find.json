@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-10T19:18:06.151718+00:00",
+  "checked_at": "2026-12-13T20:08:26.904095+00:00",
   "missing_tags": [],
   "audience": {
     "include_tags": [],
@@ -8,22 +8,114 @@
     "left_out_by_opt_out_tags": 0,
     "active_after_opt_outs": 0
   },
-  "matches": [],
-  "tagged": {
-    "tag": "Press Friend",
-    "results": [
-      {
-        "term": "spitler",
-        "result": "tagged p***@wishtv.com"
-      },
-      {
-        "term": "rita rose",
-        "result": "tagged s***@aol.com"
-      },
-      {
-        "term": "tom dock",
-        "result": "tagged t***@noahshospitals.com"
-      }
-    ]
-  }
+  "matches": [
+    {
+      "term": "rhonda",
+      "email": "j***@sbcglobal.net",
+      "first_name": "Rhonda",
+      "state": "active",
+      "in_audience": false,
+      "opted_out_tag": false,
+      "on_press_tag": false
+    },
+    {
+      "term": "paul",
+      "email": "p***@gmail.com",
+      "first_name": "Paula",
+      "state": "active",
+      "in_audience": false,
+      "opted_out_tag": false,
+      "on_press_tag": false
+    },
+    {
+      "term": "paul",
+      "email": "p***@sbcglobal.net",
+      "first_name": "Paula Smith",
+      "state": "active",
+      "in_audience": false,
+      "opted_out_tag": false,
+      "on_press_tag": false
+    },
+    {
+      "term": "paul",
+      "email": "p***@sncglobal.net",
+      "first_name": "Paula",
+      "state": "active",
+      "in_audience": false,
+      "opted_out_tag": false,
+      "on_press_tag": false
+    },
+    {
+      "term": "paul",
+      "email": "p***@workhousemedia.com",
+      "first_name": null,
+      "state": "active",
+      "in_audience": false,
+      "opted_out_tag": false,
+      "on_press_tag": false
+    },
+    {
+      "term": "paul",
+      "email": "p***@jppcreativemedia.com",
+      "first_name": "Paul",
+      "state": "active",
+      "in_audience": false,
+      "opted_out_tag": false,
+      "on_press_tag": false
+    },
+    {
+      "term": "wright",
+      "email": "w***@gmail.com",
+      "first_name": "Ray",
+      "state": "active",
+      "in_audience": false,
+      "opted_out_tag": false,
+      "on_press_tag": false
+    },
+    {
+      "term": "miller",
+      "email": "b***@gmail.com",
+      "first_name": "Eileen",
+      "state": "active",
+      "in_audience": false,
+      "opted_out_tag": false,
+      "on_press_tag": false
+    },
+    {
+      "term": "miller",
+      "email": "s***@googlemail.com",
+      "first_name": "Salvador",
+      "state": "active",
+      "in_audience": false,
+      "opted_out_tag": false,
+      "on_press_tag": false
+    },
+    {
+      "term": "miller",
+      "email": "s***@yahoo.com",
+      "first_name": "Samantha Miller",
+      "state": "active",
+      "in_audience": false,
+      "opted_out_tag": false,
+      "on_press_tag": false
+    },
+    {
+      "term": "miller",
+      "email": "e***@gmail.com",
+      "first_name": "Erina",
+      "state": "active",
+      "in_audience": false,
+      "opted_out_tag": false,
+      "on_press_tag": false
+    },
+    {
+      "term": "miller",
+      "email": "j***@oki.wish.org",
+      "first_name": null,
+      "state": "active",
+      "in_audience": false,
+      "opted_out_tag": false,
+      "on_press_tag": false
+    }
+  ]
 }
