@@ -35,6 +35,10 @@ Meatball is now a gift under Grayson's tree for Grayson's Big Brave Christmas. W
 
 [[button: See Grayson's tree | https://kjontheair.com/brave-christmas]]
 
+**Our next gathering is PurrCon!** Come see us at PurrCon inside PopCon Indianapolis, March 26–28, 2027. And keep an eye on your inbox, because we may have a pop-up before then too. 🐾
+
+[[button: Get PurrCon updates | https://kjontheair.com/purrcon]]
+
 Thank you for making today brave in more ways than one.
 
 Now go give your cats an extra-long cuddle and a slow blink from me. 💛
