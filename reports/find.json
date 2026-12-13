@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-13T21:05:19.744105+00:00",
+  "checked_at": "2026-12-13T21:13:48.705589+00:00",
   "missing_tags": [],
   "audience": {
     "include_tags": [],
@@ -8,18 +8,24 @@
     "left_out_by_opt_out_tags": 0,
     "active_after_opt_outs": 0
   },
-  "matches": [],
-  "tagged": {
-    "tag": "Holiday Story Time 2026",
-    "results": [
-      {
-        "term": "jppcreativemedia",
-        "result": "tagged p***@jppcreativemedia.com"
-      },
-      {
-        "term": "chicagogal",
-        "result": "tagged c***@gmail.com"
-      }
-    ]
-  }
+  "matches": [
+    {
+      "term": "alvarez",
+      "email": "g***@gmail.com",
+      "first_name": "Geraldo J Alvarez",
+      "state": "active",
+      "in_audience": false,
+      "opted_out_tag": false,
+      "on_press_tag": false
+    },
+    {
+      "term": "geraldo",
+      "email": "g***@gmail.com",
+      "first_name": "Geraldo J Alvarez",
+      "state": "active",
+      "in_audience": false,
+      "opted_out_tag": false,
+      "on_press_tag": false
+    }
+  ]
 }
