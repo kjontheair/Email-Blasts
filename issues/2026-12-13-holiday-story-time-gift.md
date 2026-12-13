@@ -31,7 +31,7 @@ I promised you a little something, so here it is. These gifts are just for the p
 
 ![Meatball at Smitten Kitten Cat Cafe, a gift under Grayson's Christmas tree](images/2026-12-13-meatball-brave-christmas.jpg)
 
-Meatball is now a gift under Grayson's tree for Grayson's Big Brave Christmas. With the donations that came in, we're now at **$746 of our $2,000 goal** for the Grayson Foundation, which helps cats living with kidney disease and stomatitis. If you added your cat this morning, you'll see them under the tree now.
+Meatball is now a gift under Grayson's tree for Grayson's Big Brave Christmas. With the donations that came in, we're now at **$746 of our $2,000 goal** for the Grayson Foundation, where our mission is to give cats more good days. If you added your cat this morning, you'll see them under the tree now.
 
 [[button: See Grayson's tree | https://kjontheair.com/brave-christmas]]
 
