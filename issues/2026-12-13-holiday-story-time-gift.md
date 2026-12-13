@@ -15,7 +15,7 @@ This morning at Smitten Kitten was one of those for me. You chose to spend part 
 
 I promised you a little something, so here it is. These gifts are just for the people who were there today.
 
-**Your first gift: a New Year's poem from Grayson.** If you loved *'Twas the Night Before Cat-Mas*, this one picks up where it left off, on the night before New Year's.
+**Your first gift: a New Year's poem from Grayson.** If you loved *'Twas the Night Before Cat-Mas*, this one picks up where it left off, on the night before New Year's. It'll go out to everyone later, but you're getting it first. 💛
 
 ![Twas the Night Before New Year's, a Grayson poem](images/2026-12-13-new-year-grayson-poem.jpg)
 
