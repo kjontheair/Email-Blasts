@@ -11,21 +11,21 @@ Isn't it funny how the smallest mornings can turn out to be the ones you remembe
 
 This morning at Smitten Kitten was one of those for me. You chose to spend part of your Sunday with a story, a room full of cats, and a little gray tabby who taught me that being brave doesn't mean being big. It means showing up with love. And you showed up.
 
+![Our holiday story time group at Smitten Kitten Cat Cafe](images/2026-12-13-story-time-group.jpg)
+
 I promised you a little something, so here it is. These gifts are just for the people who were there today.
 
-**[VIDEO GOES HERE: KJ's thank-you video link]**
-
-**Your first gift: 12 Ways to Be Brave This Holiday.** Twelve small reminders for the busy, beautiful, sometimes hard days of the season. Print it, stick it on the fridge, or keep it on your phone.
-
-![12 Ways to Be Brave This Holiday card with a little gray kitty](images/2026-12-13-12-ways-to-be-brave.jpg)
-
-[[button: Download the printable card | https://raw.githubusercontent.com/kjontheair/Email-Blasts/main/images/12-ways-to-be-brave-card.pdf]]
-
-**Your second gift: a New Year's poem from Grayson.** If you loved *'Twas the Night Before Cat-Mas*, this one picks up where it left off, on the night before New Year's.
+**Your first gift: a New Year's poem from Grayson.** If you loved *'Twas the Night Before Cat-Mas*, this one picks up where it left off, on the night before New Year's.
 
 ![Twas the Night Before New Year's, a Grayson poem](images/2026-12-13-new-year-grayson-poem.jpg)
 
 [[button: Download the poem | https://raw.githubusercontent.com/kjontheair/Email-Blasts/main/images/twas-the-night-before-new-years-grayson-poem.pdf]]
+
+**Your second gift: 12 Ways to Be Brave This Holiday.** Twelve small reminders for the busy, beautiful, sometimes hard days of the season. Print it, stick it on the fridge, or keep it on your phone.
+
+![12 Ways to Be Brave This Holiday card with a little gray kitty](images/2026-12-13-12-ways-to-be-brave.jpg)
+
+[[button: Download the printable card | https://raw.githubusercontent.com/kjontheair/Email-Blasts/main/images/12-ways-to-be-brave-card.pdf]]
 
 **One more thing from this morning.** This sweet soul is Meatball, who lives at Smitten Kitten. Meatball felt so much like Grayson, it was like he was right there with us.
 
