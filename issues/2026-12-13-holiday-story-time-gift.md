@@ -7,9 +7,9 @@ to: Holiday Story Time 2026
 ---
 Hi friend,
 
-Have you ever walked into a room a little nervous and walked out feeling like you'd been wrapped in a warm blanket?
+Isn't it funny how the smallest mornings can turn out to be the ones you remember most?
 
-That was this morning at Smitten Kitten for me. You chose to spend part of your Sunday with a story, a room full of cats, and a little gray tabby who taught me that being brave doesn't mean being big. It means showing up with love. And you showed up.
+This morning at Smitten Kitten was one of those for me. You chose to spend part of your Sunday with a story, a room full of cats, and a little gray tabby who taught me that being brave doesn't mean being big. It means showing up with love. And you showed up.
 
 I promised you a little something, so here it is. These gifts are just for the people who were there today.
 
@@ -27,7 +27,15 @@ I promised you a little something, so here it is. These gifts are just for the p
 
 [[button: Download the poem | https://raw.githubusercontent.com/kjontheair/Email-Blasts/main/images/twas-the-night-before-new-years-grayson-poem.pdf]]
 
-Half of today's book sales went to the Grayson Foundation, which helps cats living with kidney disease and stomatitis. Thank you for making today brave in more ways than one.
+**One more thing from this morning.** This sweet soul is Meatball, who lives at Smitten Kitten. Meatball felt so much like Grayson, it was like he was right there with us.
+
+![Meatball at Smitten Kitten Cat Cafe, a gift under Grayson's Christmas tree](images/2026-12-13-meatball-brave-christmas.jpg)
+
+Meatball is now a gift under Grayson's tree for Grayson's Big Brave Christmas. With the donations that came in, we're now at **$746 of our $2,000 goal** for the Grayson Foundation, which helps cats living with kidney disease and stomatitis. If you added your cat this morning, you'll see them under the tree now.
+
+[[button: See Grayson's tree | https://kjontheair.com/brave-christmas]]
+
+Thank you for making today brave in more ways than one.
 
 Now go give your cats an extra-long cuddle and a slow blink from me. 💛
 
