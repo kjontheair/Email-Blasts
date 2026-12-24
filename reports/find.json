@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-24T13:32:17.244326+00:00",
+  "checked_at": "2026-12-24T13:42:51.487397+00:00",
   "missing_tags": [],
   "forced_in": {
     "everycat.org": 4,
@@ -11,7 +11,8 @@
     "adcmg.com": 1,
     "merck.com": 1,
     "indyadopts.org": 1,
-    "shelbypets.com": 1
+    "shelbypets.com": 1,
+    "duckyworld.com": 1
   },
   "audience": {
     "include_tags": [
@@ -25,7 +26,7 @@
       "Press Only (auto)"
     ],
     "people_on_include_tags": 128,
-    "left_out_by_opt_out_tags": 72,
+    "left_out_by_opt_out_tags": 71,
     "left_out_by_match": [
       {
         "email": "s***@sylvester.ai",
@@ -40,13 +41,44 @@
         "first_name": "Carin"
       }
     ],
-    "active_after_opt_outs": 53
+    "active_after_opt_outs": 54
   },
   "built_tag": {
     "name": "Cat Businesses Dec 24 2026",
     "id": 27819190,
-    "added": 16,
-    "now_on_tag": 37
+    "added": 1,
+    "now_on_tag": 53
   },
-  "matches": []
+  "matches": [
+    {
+      "term": "duckyworld",
+      "email": "k***@duckyworld.com",
+      "first_name": "Kris",
+      "state": "active",
+      "in_audience": true,
+      "opted_out_tag": false,
+      "on_press_tag": true
+    }
+  ],
+  "tagged": {
+    "tag": "Cat Businesses Dec 24 2026",
+    "results": [
+      {
+        "term": "petsfit",
+        "result": "skipped: 0 matches"
+      },
+      {
+        "term": "dwshirts",
+        "result": "skipped: 0 matches"
+      },
+      {
+        "term": "giddykitty",
+        "result": "skipped: 0 matches"
+      },
+      {
+        "term": "pawchart",
+        "result": "skipped: 0 matches"
+      }
+    ]
+  }
 }
