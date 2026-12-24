@@ -1,118 +1,52 @@
 {
-  "checked_at": "2026-12-24T12:06:51.365762+00:00",
+  "checked_at": "2026-12-24T12:57:24.739978+00:00",
   "missing_tags": [],
   "audience": {
     "include_tags": [
-      "PurrCon Partners 2026",
-      "Partner/Sponsor",
-      "PURRCON 2027 RENEWAL LIST",
-      "PUrrCon Partner",
-      "PurrCon Sponsor 2025"
+      "PurrCon Partner Update Dec 2026"
     ],
     "exclude_tags": [
       "NO PURRCON SPONSOR EMAIL 2026",
       "Only personal notes",
-      "personal note only"
+      "personal note only",
+      "PURRCON PARTNERS NOT FOR BOOTH EMAILS",
+      "Press Only (auto)"
     ],
-    "people_on_include_tags": 37,
-    "left_out_by_opt_out_tags": 6,
+    "people_on_include_tags": 128,
+    "left_out_by_opt_out_tags": 109,
     "left_out_by_match": [
       {
-        "email": "s***@sojoscapital.com",
-        "first_name": "Seanne"
-      },
-      {
-        "email": "r***@drelseys.com",
-        "first_name": "Ryan"
+        "email": "m***@everycat.org",
+        "first_name": "Maggie "
       },
       {
         "email": "s***@sylvester.ai",
         "first_name": "Susan"
       },
       {
-        "email": "h***@smittenkittencatcafe.com",
-        "first_name": "Holly"
+        "email": "d***@everycat.org",
+        "first_name": null
       },
       {
-        "email": "s***@drelseys.com",
-        "first_name": "Sean"
+        "email": "s***@missionmeow.org",
+        "first_name": "Sally Williams"
+      },
+      {
+        "email": "p***@everycat.org",
+        "first_name": null
       },
       {
         "email": "c***@hideandscratch.com",
         "first_name": "Carin"
       }
     ],
-    "active_after_opt_outs": 25
+    "active_after_opt_outs": 13
   },
   "built_tag": {
-    "name": "PurrCon Partners New Year Note 2027",
-    "id": 27818363,
-    "added": 25,
+    "name": "PurrCon Booth Note Dec 24 2026",
+    "id": 27819077,
+    "added": 13,
     "now_on_tag": 0
   },
-  "matches": [
-    {
-      "term": "elsey",
-      "email": "s***@drelseys.com",
-      "first_name": "Sean",
-      "state": "active",
-      "in_audience": false,
-      "opted_out_tag": false,
-      "on_press_tag": false
-    },
-    {
-      "term": "elsey",
-      "email": "r***@drelseys.com",
-      "first_name": "Ryan",
-      "state": "active",
-      "in_audience": false,
-      "opted_out_tag": false,
-      "on_press_tag": false
-    },
-    {
-      "term": "decker",
-      "email": "s***@susandeckermedia.com",
-      "first_name": "Susan",
-      "state": "active",
-      "in_audience": false,
-      "opted_out_tag": true,
-      "on_press_tag": true
-    },
-    {
-      "term": "decker",
-      "email": "s***@sojoscapital.com",
-      "first_name": "Susan",
-      "state": "active",
-      "in_audience": false,
-      "opted_out_tag": true,
-      "on_press_tag": false
-    },
-    {
-      "term": "sojos",
-      "email": "s***@sojoscapital.com",
-      "first_name": "Seanne",
-      "state": "active",
-      "in_audience": false,
-      "opted_out_tag": false,
-      "on_press_tag": false
-    },
-    {
-      "term": "sojos",
-      "email": "s***@sojoscapital.com",
-      "first_name": "Susan",
-      "state": "active",
-      "in_audience": false,
-      "opted_out_tag": true,
-      "on_press_tag": false
-    },
-    {
-      "term": "smitten",
-      "email": "h***@smittenkittencatcafe.com",
-      "first_name": "Holly",
-      "state": "active",
-      "in_audience": false,
-      "opted_out_tag": false,
-      "on_press_tag": false
-    }
-  ]
+  "matches": []
 }
