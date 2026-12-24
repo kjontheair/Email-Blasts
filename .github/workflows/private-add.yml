@@ -1,0 +1,28 @@
+name: Add people to Kit privately
+
+on:
+  push:
+    branches: [main]
+    paths: ["engine/private_add.py"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  add:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q markdown pyyaml cryptography
+      - name: Add people (no emails in the log)
+        env:
+          KIT_API_KEY: ${{ secrets.KIT_API_KEY }}
+        run: |
+          git config user.name "Pawsitive Vibes robot"
+          git config user.email "actions@users.noreply.github.com"
+          python engine/private_add.py
