@@ -1,0 +1,21 @@
+"""Read-only: did a website test signup reach Kit? Looks at people on the site's signup tags
+and KJ's own test addresses. Reports times, tags and state only, never anyone's email."""
+import json, sys
+from pathlib import Path
+from urllib.parse import quote
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from check import get, ROOT
+
+out = {"recent": {}, "test_addresses": {}}
+for name, tid in {"newsletter": 27819822, "grayson": 25836837}.items():
+    subs = get(f"/tags/{tid}/subscribers?per_page=1000&status=all").get("subscribers", [])
+    rows = sorted(({"tagged_at": s.get("tagged_at"), "created_at": s["created_at"], "state": s["state"],
+                    "looks_like_kj_test": s["email_address"].startswith(("kjontheair", "kj@"))} for s in subs),
+                  key=lambda r: r["tagged_at"] or r["created_at"], reverse=True)
+    out["recent"][name] = {"total": len(rows), "latest": rows[:6]}
+for n in ("test1", "test2", "test"):
+    for s in get(f"/subscribers?email_address={quote(f'kjontheair+{n}@gmail.com', safe='')}&status=all").get("subscribers", []):
+        out["test_addresses"][n] = {"state": s["state"], "created_at": s["created_at"], "has_first": bool(s["first_name"]), "has_last": bool(s["fields"].get("last_name")),
+            "tags": [t["name"] for t in get(f"/subscribers/{s['id']}/tags?per_page=100")["tags"]]}
+(ROOT / "reports" / "recent-signups.json").write_text(json.dumps(out, indent=2, ensure_ascii=False))
+print(json.dumps(out, indent=2, ensure_ascii=False))
