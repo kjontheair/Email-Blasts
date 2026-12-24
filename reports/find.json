@@ -1,6 +1,10 @@
 {
-  "checked_at": "2026-12-24T13:06:34.754927+00:00",
+  "checked_at": "2026-12-24T13:26:35.796636+00:00",
   "missing_tags": [],
+  "forced_in": {
+    "everycat.org": 4,
+    "missionmeow.org": 1
+  },
   "audience": {
     "include_tags": [
       "PurrCon Partner Update Dec 2026"
@@ -13,27 +17,11 @@
       "Press Only (auto)"
     ],
     "people_on_include_tags": 128,
-    "left_out_by_opt_out_tags": 89,
+    "left_out_by_opt_out_tags": 88,
     "left_out_by_match": [
-      {
-        "email": "m***@everycat.org",
-        "first_name": "Maggie "
-      },
       {
         "email": "s***@sylvester.ai",
         "first_name": "Susan"
-      },
-      {
-        "email": "d***@everycat.org",
-        "first_name": null
-      },
-      {
-        "email": "s***@missionmeow.org",
-        "first_name": "Sally Williams"
-      },
-      {
-        "email": "p***@everycat.org",
-        "first_name": null
       },
       {
         "email": "p***@wishtv.com",
@@ -44,13 +32,13 @@
         "first_name": "Carin"
       }
     ],
-    "active_after_opt_outs": 32
+    "active_after_opt_outs": 37
   },
   "built_tag": {
     "name": "Cat Businesses Dec 24 2026",
     "id": 27819190,
-    "added": 32,
-    "now_on_tag": 0
+    "added": 5,
+    "now_on_tag": 32
   },
   "matches": []
 }
