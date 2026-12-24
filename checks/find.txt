@@ -1,3 +1,23 @@
-find: alvarez
-find: gerry
-find: geraldo
+find: barron
+find: elsey
+find: decker
+find: sojos
+find: smitten
+include: PurrCon Partners 2026
+include: Partner/Sponsor
+include: PURRCON 2027 RENEWAL LIST
+include: PUrrCon Partner
+include: PurrCon Sponsor 2025
+exclude: NO PURRCON SPONSOR EMAIL 2026
+exclude: Only personal notes
+exclude: personal note only
+exclude_match: sylvester
+exclude_match: elsey
+exclude_match: hideandscratch
+exclude_match: smittenkitten
+exclude_match: businessfurniture
+exclude_match: llong4ever
+exclude_match: sojos
+exclude_match: susandecker
+exclude_match: sean barron
+build_tag: PurrCon Partners New Year Note 2027

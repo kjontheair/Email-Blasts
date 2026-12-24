@@ -5,6 +5,8 @@ Reads checks/find.txt:
     find: <term>            one per line; matches email address or first name
     include: <tag name>     tags to add up for the audience
     exclude: <tag name>     opt-out tags to leave out
+    exclude_match: <term>   leave out anyone whose email or first name contains this
+                            (for people already getting a personal email)
 
 Writes reports/find.json with masked emails only (j***@example.com), so no
 full subscriber address is ever saved in the repo.
@@ -64,6 +66,8 @@ def main():
     finds = [l.split(":", 1)[1].strip().lower() for l in lines if l.lower().startswith("find:")]
     inc = [l.split(":", 1)[1].strip() for l in lines if l.lower().startswith("include:")]
     exc = [l.split(":", 1)[1].strip() for l in lines if l.lower().startswith("exclude:")]
+    exm = [l.split(":", 1)[1].strip().lower() for l in lines if l.lower().startswith("exclude_match:")]
+    exm = [t for t in exm if t]
     build = [l.split(":", 1)[1].strip() for l in lines if l.lower().startswith("build_tag:")]
 
     tags = tag_ids()
@@ -84,11 +88,17 @@ def main():
     blocked = ids_for(exc)
     subs = all_subscribers()
     by_id = {s["id"]: s for s in subs}
-    active_aud = {i for i in audience - blocked if by_id.get(i, {}).get("state") == "active"}
+    personal = {s["id"] for s in subs
+                if any(t in (s.get("email_address") or "").lower()
+                       or t in (s.get("first_name") or "").lower() for t in exm)}
+    active_aud = {i for i in audience - blocked - personal
+                  if by_id.get(i, {}).get("state") == "active"}
     report["audience"] = {
         "include_tags": inc, "exclude_tags": exc,
         "people_on_include_tags": len(audience),
         "left_out_by_opt_out_tags": len(audience & blocked),
+        "left_out_by_match": [{"email": mask(by_id[i]["email_address"]), "first_name": by_id[i].get("first_name")}
+                              for i in sorted((audience - blocked) & personal)],
         "active_after_opt_outs": len(active_aud),
     }
 
