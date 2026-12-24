@@ -1,23 +1,26 @@
-find: barron
-find: elsey
-find: decker
-find: sojos
-find: smitten
-include: PurrCon Partners 2026
-include: Partner/Sponsor
-include: PURRCON 2027 RENEWAL LIST
-include: PUrrCon Partner
-include: PurrCon Sponsor 2025
+include: PurrCon Partner Update Dec 2026
 exclude: NO PURRCON SPONSOR EMAIL 2026
 exclude: Only personal notes
 exclude: personal note only
+exclude: PURRCON PARTNERS NOT FOR BOOTH EMAILS
+exclude: Press Only (auto)
 exclude_match: sylvester
 exclude_match: elsey
 exclude_match: hideandscratch
 exclude_match: smittenkitten
+exclude_match: clmt.com
 exclude_match: businessfurniture
 exclude_match: llong4ever
 exclude_match: sojos
 exclude_match: susandecker
 exclude_match: sean barron
-build_tag: PurrCon Partners New Year Note 2027
+exclude_match: logical-brands
+exclude_match: playology
+exclude_match: duckyworld
+exclude_match: petsfit
+exclude_match: dwshirts
+exclude_match: missionmeow
+exclude_match: everycat
+exclude_match: giddykitty
+exclude_match: pawchart
+build_tag: PurrCon Booth Note Dec 24 2026

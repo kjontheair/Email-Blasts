@@ -186,7 +186,9 @@ def main():
                     raise SystemExit(f"{issue.name}: too late to update, it sends at {sa}")
                 kit_call(key, "PUT", f"/broadcasts/{done['broadcast_id']}", {
                     "subject": meta["subject"], "preview_text": meta["preview"],
-                    "content": email_html(meta, body, repo)})
+                    "content": email_html(meta, body, repo),
+                    # resend the time, or Kit turns the email back into a draft
+                    "published_at": sa, "send_at": sa})
                 done["update"] = str(upd)
                 receipt.write_text(json.dumps(done, indent=2))
                 print(f"updated {issue.name} → Kit broadcast {done['broadcast_id']} (still sends {sa} UTC)")
