@@ -1,0 +1,75 @@
+{
+  "recent": {
+    "newsletter": {
+      "total": 4,
+      "latest": [
+        {
+          "tagged_at": "2026-12-24T14:06:33Z",
+          "created_at": "2026-12-08T21:21:04Z",
+          "state": "active",
+          "looks_like_kj_test": false
+        },
+        {
+          "tagged_at": "2026-12-24T14:06:30Z",
+          "created_at": "2026-11-13T18:36:56Z",
+          "state": "active",
+          "looks_like_kj_test": false
+        },
+        {
+          "tagged_at": "2026-12-24T14:06:27Z",
+          "created_at": "2026-12-24T14:06:26Z",
+          "state": "active",
+          "looks_like_kj_test": false
+        },
+        {
+          "tagged_at": "2026-12-24T14:06:24Z",
+          "created_at": "2026-11-13T18:36:56Z",
+          "state": "active",
+          "looks_like_kj_test": false
+        }
+      ]
+    },
+    "grayson": {
+      "total": 47,
+      "latest": [
+        {
+          "tagged_at": "2026-11-13T18:37:27Z",
+          "created_at": "2026-11-13T18:37:07Z",
+          "state": "active",
+          "looks_like_kj_test": false
+        },
+        {
+          "tagged_at": "2026-11-13T18:37:27Z",
+          "created_at": "2026-11-13T18:37:07Z",
+          "state": "active",
+          "looks_like_kj_test": false
+        },
+        {
+          "tagged_at": "2026-11-13T18:37:27Z",
+          "created_at": "2026-11-13T18:37:07Z",
+          "state": "active",
+          "looks_like_kj_test": false
+        },
+        {
+          "tagged_at": "2026-11-13T18:37:27Z",
+          "created_at": "2026-11-13T18:37:07Z",
+          "state": "active",
+          "looks_like_kj_test": false
+        },
+        {
+          "tagged_at": "2026-11-13T18:37:27Z",
+          "created_at": "2026-11-13T18:37:07Z",
+          "state": "active",
+          "looks_like_kj_test": false
+        },
+        {
+          "tagged_at": "2026-11-13T18:37:27Z",
+          "created_at": "2026-11-13T18:37:07Z",
+          "state": "active",
+          "looks_like_kj_test": false
+        }
+      ]
+    }
+  },
+  "test_addresses": {}
+}
