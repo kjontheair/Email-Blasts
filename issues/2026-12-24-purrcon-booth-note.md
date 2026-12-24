@@ -1,9 +1,9 @@
 ---
-subject: "What cat people did this Christmas 💜"
-preview: "Happy tears, a lot of hugs, and one cat who claimed the box."
-status: draft
+subject: "The cat stole the box, but I saved you a spot 🐾"
+preview: "Meet Jay the box thief, Maryann, and the people waiting for you in March."
+status: send
 brand: purrcon
-send_at: 2026-12-24 10:00
+send_at: now
 to: Cat Businesses Dec 24 2026
 ---
 Hi friend,
