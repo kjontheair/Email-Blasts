@@ -98,6 +98,18 @@
     }
   },
   "test_addresses": {},
+  "second_inbox": [
+    {
+      "state": "active",
+      "created_at": "2026-11-13T18:37:07Z",
+      "tags": [
+        "KJ's Krew:Send me Grayson Foundation updates",
+        "Imported December 10th, 2026 at 1:04 PM",
+        "supurr in 60 2026",
+        "kj's krew"
+      ]
+    }
+  ],
   "kj_addresses": [
     {
       "kind": "kjontheairtest@…",
