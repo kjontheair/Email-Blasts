@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-24T12:52:32.869830+00:00",
+  "checked_at": "2026-12-24T13:01:43.149369+00:00",
   "ok": true,
   "account_name": "KJ Media Company",
   "plan": "free",
@@ -254,6 +254,11 @@
       "name": "Partner/Sponsor",
       "id": 25836657,
       "count": 14
+    },
+    {
+      "name": "PurrCon Booth Note Dec 24 2026",
+      "id": 27819077,
+      "count": 13
     },
     {
       "name": "PURRCON VIP 2026",

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-24T12:57:24.739978+00:00",
+  "checked_at": "2026-12-24T13:06:34.754927+00:00",
   "missing_tags": [],
   "audience": {
     "include_tags": [
@@ -13,7 +13,7 @@
       "Press Only (auto)"
     ],
     "people_on_include_tags": 128,
-    "left_out_by_opt_out_tags": 109,
+    "left_out_by_opt_out_tags": 89,
     "left_out_by_match": [
       {
         "email": "m***@everycat.org",
@@ -36,16 +36,20 @@
         "first_name": null
       },
       {
+        "email": "p***@wishtv.com",
+        "first_name": null
+      },
+      {
         "email": "c***@hideandscratch.com",
         "first_name": "Carin"
       }
     ],
-    "active_after_opt_outs": 13
+    "active_after_opt_outs": 32
   },
   "built_tag": {
-    "name": "PurrCon Booth Note Dec 24 2026",
-    "id": 27819077,
-    "added": 13,
+    "name": "Cat Businesses Dec 24 2026",
+    "id": 27819190,
+    "added": 32,
     "now_on_tag": 0
   },
   "matches": []
