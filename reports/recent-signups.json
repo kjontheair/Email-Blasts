@@ -24,10 +24,10 @@
       ]
     },
     "grayson": {
-      "total": 47,
+      "total": 48,
       "latest": [
         {
-          "tagged_at": "2026-11-13T18:37:27Z",
+          "tagged_at": "2026-12-24T15:24:32Z",
           "created_at": "2026-11-13T18:37:07Z",
           "state": "active",
           "looks_like_kj_test": false
@@ -97,7 +97,17 @@
       "latest": []
     }
   },
-  "test_addresses": {},
+  "test_addresses": {
+    "test1": {
+      "state": "active",
+      "created_at": "2026-12-24T15:27:37Z",
+      "has_first": true,
+      "has_last": true,
+      "tags": [
+        "KJ's Krew:Send me Grayson Foundation updates"
+      ]
+    }
+  },
   "second_inbox": [
     {
       "state": "active",
@@ -209,6 +219,11 @@
     }
   ],
   "anyone_new_since_9_15am": [
+    {
+      "created_at": "2026-12-24T15:27:37Z",
+      "state": "active",
+      "looks_like_kj_test": true
+    },
     {
       "created_at": "2026-12-24T14:56:40Z",
       "state": "active",
