@@ -42,3 +42,17 @@ keep_domain: furzapper.com
 keep_domain: naturalpetfoodgroup.com
 force_domain: everycat.org
 force_domain: missionmeow.org
+keep_domain: calmingcreek.com
+keep_domain: monchateau.us
+keep_domain: vezer.fi
+keep_domain: sonomabrands.com
+keep_domain: petsit.com
+keep_domain: associationofpetprofessionals.com
+force_domain: veg.com
+force_domain: petvet365.com
+force_domain: pawsstop.com
+force_domain: cosmossuperior.com
+force_domain: adcmg.com
+force_domain: merck.com
+force_domain: indyadopts.org
+force_domain: shelbypets.com
