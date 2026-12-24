@@ -16,11 +16,6 @@ exclude_match: susandecker
 exclude_match: sean barron
 exclude_match: logical-brands
 exclude_match: playology
-exclude_match: duckyworld
-exclude_match: petsfit
-exclude_match: dwshirts
-exclude_match: giddykitty
-exclude_match: pawchart
 build_tag: Cat Businesses Dec 24 2026
 exclude_match: wishtv
 keep_domain: npg.pet
@@ -56,3 +51,14 @@ force_domain: adcmg.com
 force_domain: merck.com
 force_domain: indyadopts.org
 force_domain: shelbypets.com
+force_domain: duckyworld.com
+find: duckyworld
+find: petsfit
+find: dwshirts
+find: giddykitty
+find: pawchart
+tag_as: Cat Businesses Dec 24 2026
+tag: petsfit
+tag: dwshirts
+tag: giddykitty
+tag: pawchart
