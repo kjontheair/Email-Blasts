@@ -1,9 +1,17 @@
 {
-  "checked_at": "2026-12-24T13:26:35.796636+00:00",
+  "checked_at": "2026-12-24T13:32:17.244326+00:00",
   "missing_tags": [],
   "forced_in": {
     "everycat.org": 4,
-    "missionmeow.org": 1
+    "missionmeow.org": 1,
+    "veg.com": 2,
+    "petvet365.com": 1,
+    "pawsstop.com": 1,
+    "cosmossuperior.com": 1,
+    "adcmg.com": 1,
+    "merck.com": 1,
+    "indyadopts.org": 1,
+    "shelbypets.com": 1
   },
   "audience": {
     "include_tags": [
@@ -17,7 +25,7 @@
       "Press Only (auto)"
     ],
     "people_on_include_tags": 128,
-    "left_out_by_opt_out_tags": 88,
+    "left_out_by_opt_out_tags": 72,
     "left_out_by_match": [
       {
         "email": "s***@sylvester.ai",
@@ -32,13 +40,13 @@
         "first_name": "Carin"
       }
     ],
-    "active_after_opt_outs": 37
+    "active_after_opt_outs": 53
   },
   "built_tag": {
     "name": "Cat Businesses Dec 24 2026",
     "id": 27819190,
-    "added": 5,
-    "now_on_tag": 32
+    "added": 16,
+    "now_on_tag": 37
   },
   "matches": []
 }
