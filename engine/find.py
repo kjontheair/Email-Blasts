@@ -69,6 +69,8 @@ def main():
     exm = [l.split(":", 1)[1].strip().lower() for l in lines if l.lower().startswith("exclude_match:")]
     exm = [t for t in exm if t]
     build = [l.split(":", 1)[1].strip() for l in lines if l.lower().startswith("build_tag:")]
+    # keep_domain: a business kept even though an old import also tagged it as press
+    keep = [l.split(":", 1)[1].strip().lower() for l in lines if l.lower().startswith("keep_domain:")]
 
     tags = tag_ids()
     tag_name = {v: k for k, v in tags.items()}
@@ -91,6 +93,11 @@ def main():
     personal = {s["id"] for s in subs
                 if any(t in (s.get("email_address") or "").lower()
                        or t in (s.get("first_name") or "").lower() for t in exm)}
+    if keep:
+        hard = ids_for([n for n in exc if n.lower() != "press only (auto)"])
+        kept = {s["id"] for s in subs
+                if (s.get("email_address") or "").lower().rpartition("@")[2] in keep}
+        blocked -= (kept - hard)
     active_aud = {i for i in audience - blocked - personal
                   if by_id.get(i, {}).get("state") == "active"}
     report["audience"] = {

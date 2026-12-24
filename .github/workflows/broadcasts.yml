@@ -3,7 +3,7 @@ name: Check broadcast status
 on:
   push:
     branches: [main]
-    paths: ["engine/broadcasts.py", "engine/audience_breakdown.py"]
+    paths: ["engine/broadcasts.py"]
   workflow_dispatch:
 
 permissions:
@@ -20,6 +20,4 @@ jobs:
       - name: Ask Kit what happened to recent emails
         env:
           KIT_API_KEY: ${{ secrets.KIT_API_KEY }}
-        run: |
-          python engine/broadcasts.py
-          python engine/audience_breakdown.py
+        run: python engine/broadcasts.py

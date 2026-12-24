@@ -23,4 +23,22 @@ exclude_match: missionmeow
 exclude_match: everycat
 exclude_match: giddykitty
 exclude_match: pawchart
-build_tag: PurrCon Booth Note Dec 24 2026
+build_tag: Cat Businesses Dec 24 2026
+exclude_match: wishtv
+keep_domain: npg.pet
+keep_domain: square.pet
+keep_domain: travelcatshop.com
+keep_domain: icelandicplus.com
+keep_domain: nw-naturals.net
+keep_domain: petplay.com
+keep_domain: caitec.com
+keep_domain: marshallpet.com
+keep_domain: vitalplanet.com
+keep_domain: royalcanin.com
+keep_domain: innovativepetlab.com
+keep_domain: snoozerpetproducts.com
+keep_domain: tenlives.com
+keep_domain: scoutandzoes.com
+keep_domain: petsafe.net
+keep_domain: furzapper.com
+keep_domain: naturalpetfoodgroup.com

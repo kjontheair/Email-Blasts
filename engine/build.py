@@ -136,7 +136,7 @@ def email_html(meta, md_text: str, repo: str | None = None) -> str:
                   f'  <a href="https://givebutter.com/graysonfoundation" style="color:{PLUM};font-weight:bold;">Give</a>\n'
                   '  <div style="margin-top:8px;font-size:12px;">The Grayson Foundation, Inc. is a 501(c)(3) nonprofit.</div>')
     elif str(meta.get("brand", "")).lower() == "purrcon":
-        kicker, masthead = "PurrCon Partner Update", "PurrCon"
+        kicker, masthead = "For Cat-Loving Businesses", "PurrCon"
         footer = (f'<a href="https://kjontheair.com/purrcon" style="color:{PLUM};font-weight:bold;">PurrCon</a> &nbsp;·&nbsp;\n'
                   f'  <a href="https://kjontheair.com/purrcon-partner" style="color:{PLUM};font-weight:bold;">Partner with PurrCon</a>\n'
                   '  <div style="margin-top:8px;font-size:12px;">March 26–28, 2027 · Inside PopCon Indianapolis</div>')
