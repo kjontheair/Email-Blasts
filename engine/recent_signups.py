@@ -34,4 +34,4 @@ new = get("/subscribers?per_page=100&status=all&created_after=2026-12-24T14:15:0
 out["anyone_new_since_9_15am"] = [{"created_at": s["created_at"], "state": s["state"], "looks_like_kj_test": s["email_address"].startswith(("kjontheair", "kj@"))} for s in new if s["created_at"] >= "2026-12-24T14:15"]
 (ROOT / "reports" / "recent-signups.json").write_text(json.dumps(out, indent=2, ensure_ascii=False))
 print(json.dumps(out, indent=2, ensure_ascii=False))
-# last asked: Thu Dec 24 14:58:55 UTC 2026
+# last asked: Thu Dec 24 15:01:18 UTC 2026
