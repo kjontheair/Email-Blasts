@@ -1,5 +1,12 @@
 {
   "community": {
+    "http": 200,
+    "reply": {
+      "ok": true
+    },
+    "tags": []
+  },
+  "guide": {
     "http": 502,
     "reply": {
       "ok": false,
@@ -7,44 +14,21 @@
     },
     "tags": []
   },
-  "guide": {
-    "http": 200,
-    "reply": {
-      "ok": true
-    },
-    "state": "active",
-    "name": "KJ",
-    "last": "Test",
-    "tags": [
-      "wellbeingfest",
-      "KJ's Krew:Cat Life & The SuPURR Society 🐾",
-      "Purrcon Community"
-    ]
-  },
   "newsletter": {
-    "http": 200,
+    "http": 502,
     "reply": {
-      "ok": true
+      "ok": false,
+      "reason": "kit"
     },
-    "state": "active",
-    "name": "KJ",
-    "last": "Test",
-    "tags": [
-      "KJ's Krew:Positive Vibes for Your Life",
-      "Site: Pawsitive Vibes signup"
-    ]
+    "tags": []
   },
   "grayson": {
-    "http": 200,
+    "http": 502,
     "reply": {
-      "ok": true
+      "ok": false,
+      "reason": "kit"
     },
-    "state": "active",
-    "name": "KJ",
-    "last": "Test",
-    "tags": [
-      "KJ's Krew:Send me Grayson Foundation updates"
-    ]
+    "tags": []
   },
   "renewal": {
     "http": 200,
@@ -55,7 +39,11 @@
     "name": "KJ",
     "last": "Test",
     "tags": [
-      "Site: PurrCon 2027 renewal form"
+      "Site: PurrCon 2027 renewal form",
+      "Site: Interest - Partnerships",
+      "Purrcon Community",
+      "Site: Interest - Workplace well-being",
+      "KJ's Krew:Cat Life & The SuPURR Society 🐾"
     ]
   },
   "cleanup": {},
