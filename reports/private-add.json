@@ -1,0 +1,26 @@
+[
+  {
+    "person": 1,
+    "state": "active",
+    "already_in_kit": true,
+    "tagged": true
+  },
+  {
+    "person": 2,
+    "state": "active",
+    "already_in_kit": false,
+    "tagged": true
+  },
+  {
+    "person": 3,
+    "state": "active",
+    "already_in_kit": true,
+    "tagged": true
+  },
+  {
+    "person": 4,
+    "state": "active",
+    "already_in_kit": true,
+    "tagged": true
+  }
+]
