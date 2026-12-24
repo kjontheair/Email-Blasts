@@ -98,6 +98,18 @@ def main():
         kept = {s["id"] for s in subs
                 if (s.get("email_address") or "").lower().rpartition("@")[2] in keep}
         blocked -= (kept - hard)
+    # force_domain: KJ asked for this partner by name, so the "not for booth
+    # emails" tag doesn't hold them back (real opt-out tags still do)
+    force = [l.split(":", 1)[1].strip().lower() for l in lines if l.lower().startswith("force_domain:")]
+    if force:
+        hard = ids_for([n for n in exc if n.lower() not in
+                        ("press only (auto)", "purrcon partners not for booth emails")])
+        forced = {s["id"] for s in subs
+                  if (s.get("email_address") or "").lower().rpartition("@")[2] in force}
+        blocked -= (forced - hard)
+        report["forced_in"] = {d: sum(1 for i in (audience & forced) - hard
+                                      if by_id[i]["email_address"].lower().endswith("@" + d)
+                                      and by_id[i].get("state") == "active") for d in force}
     active_aud = {i for i in audience - blocked - personal
                   if by_id.get(i, {}).get("state") == "active"}
     report["audience"] = {

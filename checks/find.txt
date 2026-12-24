@@ -19,8 +19,6 @@ exclude_match: playology
 exclude_match: duckyworld
 exclude_match: petsfit
 exclude_match: dwshirts
-exclude_match: missionmeow
-exclude_match: everycat
 exclude_match: giddykitty
 exclude_match: pawchart
 build_tag: Cat Businesses Dec 24 2026
@@ -42,3 +40,5 @@ keep_domain: scoutandzoes.com
 keep_domain: petsafe.net
 keep_domain: furzapper.com
 keep_domain: naturalpetfoodgroup.com
+force_domain: everycat.org
+force_domain: missionmeow.org
