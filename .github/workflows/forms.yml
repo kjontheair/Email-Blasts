@@ -1,0 +1,29 @@
+name: List Kit forms
+
+on:
+  push:
+    branches: [main]
+    paths: ["checks/forms.txt"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  forms:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Ask Kit for its signup forms
+        env:
+          KIT_API_KEY: ${{ secrets.KIT_API_KEY }}
+        run: python engine/forms.py
+      - name: Save report
+        run: |
+          git config user.name "Pawsitive Vibes robot"
+          git config user.email "actions@users.noreply.github.com"
+          git add reports/kit-forms.json
+          git diff --cached --quiet || (git commit -m "Kit forms report" && git pull --rebase && git push)
