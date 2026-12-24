@@ -100,6 +100,15 @@
   "test_addresses": {},
   "kj_addresses": [
     {
+      "kind": "kjontheairtest@…",
+      "state": "active",
+      "created_at": "2026-12-24T14:56:40Z",
+      "tags": [
+        "Site: Pawsitive Vibes signup",
+        "KJ's Krew:Positive Vibes for Your Life"
+      ]
+    },
+    {
       "kind": "other address, name KJ/Kari/Test",
       "state": "active",
       "created_at": "2026-11-13T18:37:07Z",
@@ -186,5 +195,11 @@
       "tags": []
     }
   ],
-  "anyone_new_since_9_15am": []
+  "anyone_new_since_9_15am": [
+    {
+      "created_at": "2026-12-24T14:56:40Z",
+      "state": "active",
+      "looks_like_kj_test": true
+    }
+  ]
 }
