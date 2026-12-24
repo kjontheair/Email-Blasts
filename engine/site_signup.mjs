@@ -42,13 +42,17 @@ export default async (req) => {
   const key = process.env.KIT_API_KEY;
   if (!key) { console.error("signup: KIT_API_KEY is not set in Netlify"); return json({ ok: false, reason: "setup" }, 503); }
 
-  const kit = async (path, body) => {
+  const kit = async (path, body, tries = 3) => {
     const r = await fetch("https://api.kit.com/v4" + path, {
       method: "POST",
       headers: { "X-Kit-Api-Key": key, "Content-Type": "application/json", Accept: "application/json" },
       body: JSON.stringify(body),
-      signal: AbortSignal.timeout(7000),
+      signal: AbortSignal.timeout(5000),
     });
+    if (r.status === 429 && tries > 1) { // Kit is busy: wait a moment and try again
+      await new Promise((done) => setTimeout(done, 1500));
+      return kit(path, body, tries - 1);
+    }
     if (!r.ok) throw new Error(`Kit ${r.status} on ${path}`);
     return r.json();
   };

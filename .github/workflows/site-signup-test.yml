@@ -3,7 +3,7 @@ name: Test the website signup code
 on:
   push:
     branches: [main]
-    paths: ["checks/site-signup-test.txt"]
+    paths: ["engine/site_signup.mjs"]
   workflow_dispatch:
 
 permissions:

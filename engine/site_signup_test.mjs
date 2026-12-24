@@ -2,7 +2,7 @@
 // checks the tags, then cleans up. Writes reports/site-signup-test.json. No emails sent.
 import fs from "node:fs";
 import handler from "./site_signup.mjs";
-const KEY = process.env.KIT_API_KEY, EMAIL = "kjontheair+kittest@gmail.com", out = {};
+const KEY = process.env.KIT_API_KEY, EMAIL = "kjontheair+kittest2@gmail.com", out = {};
 const api = async (m, p) => { const r = await fetch("https://api.kit.com/v4" + p, { method: m, headers: { "X-Kit-Api-Key": KEY, Accept: "application/json" } }); const t = await r.text(); return r.ok ? (t ? JSON.parse(t) : {}) : { error: r.status + " " + t.slice(0, 200) }; };
 const find = async () => (await api("GET", `/subscribers?email_address=${encodeURIComponent(EMAIL)}&status=all`)).subscribers?.[0];
 for (const [list, interests] of [["community", ["community", "workplace", "partner"]], ["guide", []], ["newsletter", []], ["grayson", []], ["renewal", []]]) {
