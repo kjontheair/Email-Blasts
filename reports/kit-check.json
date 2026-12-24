@@ -1,24 +1,29 @@
 {
-  "checked_at": "2026-12-13T21:08:17.197063+00:00",
+  "checked_at": "2026-12-24T12:01:33.757468+00:00",
   "ok": true,
   "account_name": "KJ Media Company",
   "plan": "free",
-  "total_subscribers": 952,
+  "total_subscribers": 945,
   "tags": [
     {
       "name": "kj's krew",
       "id": 25836791,
-      "count": 811
+      "count": 804
     },
     {
       "name": "PURRCON PARTNERS AND MEDIA TOTAL",
       "id": 25836649,
-      "count": 170
+      "count": 169
     },
     {
       "name": "PurrCon Partner Update Dec 2026",
       "id": 27196222,
       "count": 128
+    },
+    {
+      "name": "Press Only (auto)",
+      "id": 27753492,
+      "count": 117
     },
     {
       "name": "kickstarter",
@@ -201,6 +206,16 @@
       "count": 16
     },
     {
+      "name": "Imported December 13th, 2026 at 4:14 PM",
+      "id": 27330763,
+      "count": 15
+    },
+    {
+      "name": "Holiday Story Time 2026",
+      "id": 27330666,
+      "count": 15
+    },
+    {
       "name": "purrcon 1/9",
       "id": 25836984,
       "count": 15
@@ -236,11 +251,6 @@
       "count": 14
     },
     {
-      "name": "GUEST/EXPERT",
-      "id": 25836651,
-      "count": 13
-    },
-    {
       "name": "PURRCON VIP 2026",
       "id": 25836989,
       "count": 12
@@ -258,6 +268,11 @@
     {
       "name": "purrcon ticket holders 2025",
       "id": 25836733,
+      "count": 12
+    },
+    {
+      "name": "GUEST/EXPERT",
+      "id": 25836651,
       "count": 12
     },
     {
@@ -454,11 +469,6 @@
       "name": "Warm leads leads from CWA",
       "id": 25836659,
       "count": 1
-    },
-    {
-      "name": "Holiday Story Time 2026",
-      "id": 27330666,
-      "count": 0
     },
     {
       "name": "Wine",

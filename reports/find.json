@@ -1,27 +1,114 @@
 {
-  "checked_at": "2026-12-13T21:13:48.705589+00:00",
+  "checked_at": "2026-12-24T12:06:51.365762+00:00",
   "missing_tags": [],
   "audience": {
-    "include_tags": [],
-    "exclude_tags": [],
-    "people_on_include_tags": 0,
-    "left_out_by_opt_out_tags": 0,
-    "active_after_opt_outs": 0
+    "include_tags": [
+      "PurrCon Partners 2026",
+      "Partner/Sponsor",
+      "PURRCON 2027 RENEWAL LIST",
+      "PUrrCon Partner",
+      "PurrCon Sponsor 2025"
+    ],
+    "exclude_tags": [
+      "NO PURRCON SPONSOR EMAIL 2026",
+      "Only personal notes",
+      "personal note only"
+    ],
+    "people_on_include_tags": 37,
+    "left_out_by_opt_out_tags": 6,
+    "left_out_by_match": [
+      {
+        "email": "s***@sojoscapital.com",
+        "first_name": "Seanne"
+      },
+      {
+        "email": "r***@drelseys.com",
+        "first_name": "Ryan"
+      },
+      {
+        "email": "s***@sylvester.ai",
+        "first_name": "Susan"
+      },
+      {
+        "email": "h***@smittenkittencatcafe.com",
+        "first_name": "Holly"
+      },
+      {
+        "email": "s***@drelseys.com",
+        "first_name": "Sean"
+      },
+      {
+        "email": "c***@hideandscratch.com",
+        "first_name": "Carin"
+      }
+    ],
+    "active_after_opt_outs": 25
+  },
+  "built_tag": {
+    "name": "PurrCon Partners New Year Note 2027",
+    "id": 27818363,
+    "added": 25,
+    "now_on_tag": 0
   },
   "matches": [
     {
-      "term": "alvarez",
-      "email": "g***@gmail.com",
-      "first_name": "Geraldo J Alvarez",
+      "term": "elsey",
+      "email": "s***@drelseys.com",
+      "first_name": "Sean",
       "state": "active",
       "in_audience": false,
       "opted_out_tag": false,
       "on_press_tag": false
     },
     {
-      "term": "geraldo",
-      "email": "g***@gmail.com",
-      "first_name": "Geraldo J Alvarez",
+      "term": "elsey",
+      "email": "r***@drelseys.com",
+      "first_name": "Ryan",
+      "state": "active",
+      "in_audience": false,
+      "opted_out_tag": false,
+      "on_press_tag": false
+    },
+    {
+      "term": "decker",
+      "email": "s***@susandeckermedia.com",
+      "first_name": "Susan",
+      "state": "active",
+      "in_audience": false,
+      "opted_out_tag": true,
+      "on_press_tag": true
+    },
+    {
+      "term": "decker",
+      "email": "s***@sojoscapital.com",
+      "first_name": "Susan",
+      "state": "active",
+      "in_audience": false,
+      "opted_out_tag": true,
+      "on_press_tag": false
+    },
+    {
+      "term": "sojos",
+      "email": "s***@sojoscapital.com",
+      "first_name": "Seanne",
+      "state": "active",
+      "in_audience": false,
+      "opted_out_tag": false,
+      "on_press_tag": false
+    },
+    {
+      "term": "sojos",
+      "email": "s***@sojoscapital.com",
+      "first_name": "Susan",
+      "state": "active",
+      "in_audience": false,
+      "opted_out_tag": true,
+      "on_press_tag": false
+    },
+    {
+      "term": "smitten",
+      "email": "h***@smittenkittencatcafe.com",
+      "first_name": "Holly",
       "state": "active",
       "in_audience": false,
       "opted_out_tag": false,
