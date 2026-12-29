@@ -74,6 +74,18 @@ def main():
           "donors_who_chose_regular_emails": len(donors & chose),
           "grayson_only_before": len(updates - chose), "grayson_only_now": len((updates | donors) - chose),
           "donor_like_tags": sorted(n for n in names if "donor" in n or "donat" in n)}
+    # Were the protected people already on the full Krew list, and what else ties them to KJ? (counts only)
+    krew = who("kj's krew") | who("kj krew")
+    ignore = ("grayson", "give a cat a box", "imported", "kj's krew", "kj krew", "(auto)")
+    def ties(ids):
+        combos, t_ = Counter(), Counter()
+        for sid in ids:
+            ts = sorted(t["name"] for t in get(f"/subscribers/{sid}/tags?per_page=1000").get("tags", [])
+                        if not any(w in t["name"].lower() for w in ignore))
+            t_.update(ts); combos["has other ties" if ts else "Grayson / box only"] += 1
+        return {"people": len(ids), "in_krew": len(ids & krew), "box": len(ids & box), **combos, "other_tags": t_.most_common(30)}
+    st["seven_new_donors"] = ties(donors - updates - chose)
+    st["updates_only"] = ties(updates - chose)
     (ROOT / "reports" / "grayson-stewardship.json").write_text(json.dumps(st, indent=2))
     print(json.dumps(st))
 
