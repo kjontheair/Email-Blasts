@@ -54,7 +54,10 @@ def kit_tags(key: str) -> dict:
 # An "everyone" email reaches them too when the issue says `include: grayson`.
 PROTECTED = {
     "grayson": {
-        "source": ["KJ's Krew:Send me Grayson Foundation updates"],
+        # Updates signups AND everyone tagged as a Foundation donor (Dec 29, 2026).
+        "source": ["KJ's Krew:Send me Grayson Foundation updates",
+                   "grayson foundation donors",
+                   "grayson foundation first donors 9242026"],
         "also_chose": [
             "KJ's Krew:Cat Life & The SuPURR Society 🐾",
             "KJ's Krew:Positive Vibes for Your Life",

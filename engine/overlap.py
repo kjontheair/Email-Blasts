@@ -62,6 +62,21 @@ def main():
         out.write_text(json.dumps(report, indent=2))
         print(json.dumps({k: v for k, v in report.items() if k != "other_tags"}))
 
+    # Stewardship: updates signups vs. tagged donors (counts only).
+    who = lambda n: set(members(names[n.lower()])) if n.lower() in names else set()  # noqa: E731
+    updates = who("KJ's Krew:Send me Grayson Foundation updates")
+    donors = who("grayson foundation donors") | who("grayson foundation first donors 9242026")
+    chose = set().union(*(who(n) for n in PROTECTED["grayson"]["also_chose"]))
+    box = who("give a cat a box")
+    st = {"checked_at": datetime.now(timezone.utc).isoformat(), "updates": len(updates), "donors": len(donors),
+          "updates_not_donor": len(updates - donors), "updates_not_donor_gave_a_box": len((updates - donors) & box),
+          "donors_not_on_updates": len(donors - updates), "newly_protected": len(donors - updates - chose),
+          "donors_who_chose_regular_emails": len(donors & chose),
+          "grayson_only_before": len(updates - chose), "grayson_only_now": len((updates | donors) - chose),
+          "donor_like_tags": sorted(n for n in names if "donor" in n or "donat" in n)}
+    (ROOT / "reports" / "grayson-stewardship.json").write_text(json.dumps(st, indent=2))
+    print(json.dumps(st))
+
 
 if __name__ == "__main__":
     main()
