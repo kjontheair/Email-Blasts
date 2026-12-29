@@ -1,14 +1,14 @@
 {
-  "checked_at": "2026-12-29T15:00:41.974409+00:00",
+  "checked_at": "2026-12-29T15:57:56.453032+00:00",
   "updates": 49,
   "donors": 24,
   "updates_not_donor": 32,
   "updates_not_donor_gave_a_box": 28,
   "donors_not_on_updates": 7,
   "newly_protected": 7,
-  "donors_who_chose_regular_emails": 1,
-  "grayson_only_before": 45,
-  "grayson_only_now": 52,
+  "donors_who_chose_regular_emails": 7,
+  "grayson_only_before": 30,
+  "grayson_only_now": 37,
   "donor_like_tags": [
     "grayson foundation donors",
     "grayson foundation first donors 9242026"
@@ -31,128 +31,10 @@
     ]
   },
   "updates_only": {
-    "people": 45,
-    "in_krew": 44,
-    "box": 32,
+    "people": 30,
+    "in_krew": 29,
+    "box": 21,
     "Grayson / box only": 30,
-    "has other ties": 15,
-    "other_tags": [
-      [
-        "purrcon volunteers",
-        5
-      ],
-      [
-        "supurr in 60 2026",
-        4
-      ],
-      [
-        "Holiday Story Time 2026",
-        3
-      ],
-      [
-        "Unsatisfied",
-        3
-      ],
-      [
-        "LEAGUE",
-        3
-      ],
-      [
-        "kickstarter",
-        3
-      ],
-      [
-        "PURRCON 2 VIP",
-        2
-      ],
-      [
-        "PurrCon VIP",
-        2
-      ],
-      [
-        "PURRCON PARTNERS AND MEDIA TOTAL",
-        2
-      ],
-      [
-        "Kinda Nerdy Awards",
-        2
-      ],
-      [
-        "popcon 2024",
-        2
-      ],
-      [
-        "popcon winners 2024",
-        2
-      ],
-      [
-        "Purr Prom Attendees 2025",
-        2
-      ],
-      [
-        "SIGNED UP FOR SUPURR IN 60 2026",
-        2
-      ],
-      [
-        "SuPURR Cat Society Free Newsletter",
-        1
-      ],
-      [
-        "purrcon paid attendees on 1/28/2026",
-        1
-      ],
-      [
-        "purrcon ticket holders 2025",
-        1
-      ],
-      [
-        "CAT PARTNER LEADS - NOT PAST SPONSORS",
-        1
-      ],
-      [
-        "Cat Businesses Dec 24 2026",
-        1
-      ],
-      [
-        "Press Friend",
-        1
-      ],
-      [
-        "PurrCon Booth Note Dec 24 2026",
-        1
-      ],
-      [
-        "PurrCon Partner Update Dec 2026",
-        1
-      ],
-      [
-        "new cat press 2026",
-        1
-      ],
-      [
-        "KJ TEST",
-        1
-      ],
-      [
-        "Press",
-        1
-      ],
-      [
-        "birthday free month",
-        1
-      ],
-      [
-        "Oddity Files",
-        1
-      ],
-      [
-        "purrcon holiday priority window email",
-        1
-      ],
-      [
-        "LIVE",
-        1
-      ]
-    ]
+    "other_tags": []
   }
 }
