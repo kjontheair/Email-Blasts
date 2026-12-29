@@ -64,6 +64,7 @@ PROTECTED = {
             "KJ's Krew:Cat Life & The SuPURR Society 🐾",
             "KJ's Krew:Positive Vibes for Your Life",
             "KJ's Krew:Kinda Nerdy & Pop Culture 🎬",
+            "Grayson + Krew",  # KJ approved these people for everyone emails too (Dec 29, 2026)
         ],
         "only_tag": "Grayson Updates Only",
     },
