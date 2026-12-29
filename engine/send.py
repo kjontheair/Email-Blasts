@@ -54,10 +54,12 @@ def kit_tags(key: str) -> dict:
 # An "everyone" email reaches them too when the issue says `include: grayson`.
 PROTECTED = {
     "grayson": {
-        # Updates signups AND everyone tagged as a Foundation donor (Dec 29, 2026).
-        "source": ["KJ's Krew:Send me Grayson Foundation updates",
-                   "grayson foundation donors",
-                   "grayson foundation first donors 9242026"],
+        "source": ["KJ's Krew:Send me Grayson Foundation updates"],
+        # Foundation donors are protected too, but only if they were NOT already on
+        # the full Krew list. KJ, Dec 29, 2026: Krew people should not be left off.
+        "source_unless_krew": ["grayson foundation donors",
+                               "grayson foundation first donors 9242026"],
+        "krew": ["kj's krew", "kj krew"],
         "also_chose": [
             "KJ's Krew:Cat Life & The SuPURR Society 🐾",
             "KJ's Krew:Positive Vibes for Your Life",
@@ -115,6 +117,11 @@ def refresh_only_tag(key, group):
     have_names = lambda names: [n for n in names if n.strip().lower() in tags]  # noqa: E731
     source = set().union(set(), *(tag_members(key, i) for i in _ids(have_names(cfg["source"]), tags)))
     chose = set().union(set(), *(tag_members(key, i) for i in _ids(have_names(cfg["also_chose"]), tags)))
+    extra = cfg.get("source_unless_krew")
+    if extra:
+        krew = set().union(set(), *(tag_members(key, i) for i in _ids(have_names(cfg["krew"]), tags)))
+        donors = set().union(set(), *(tag_members(key, i) for i in _ids(have_names(extra), tags)))
+        source |= donors - krew
     want = source - chose
     only_id = tags.get(cfg["only_tag"].strip().lower())
     if only_id is None:
