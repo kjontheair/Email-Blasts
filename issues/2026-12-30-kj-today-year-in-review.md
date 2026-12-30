@@ -1,7 +1,7 @@
 ---
 subject: "Tonight at 7: what was your favorite this year? 🎬"
 preview: "Show, game, movie or book. Tell me, then come to our annual Holiday Hang!"
-status: send
+status: draft
 to: everyone
 send_at: now
 ---
